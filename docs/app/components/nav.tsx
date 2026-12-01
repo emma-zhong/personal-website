@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 const navItems = {
   '/': {
-    name: '–',
+    name: 'home',
   },
   '/courses': {
     name: 'courses',
