@@ -160,7 +160,14 @@ table {
 .home-portrait {
   width: 100%;
   height: auto;
-  border-radius: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .home-hero {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
 }
 
 @media (max-width: 767px) {
@@ -206,8 +213,12 @@ table {
     stroke-dashoffset: 1200px;
   }
 
-  70% {
+  25% {
     fill-opacity: 0;
+  }
+
+  45% {
+    fill-opacity: 1;
   }
 
   100% {
