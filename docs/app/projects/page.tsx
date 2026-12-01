@@ -14,12 +14,15 @@ export default function ProjectsPage() {
         <InstagramUnsaveScript />
         <EnglishToCodeProject />
         <div className="text-sm">
-          <a
-            href="https://github.com/emma-zhong/personal-website"
-            className="font-medium underline decoration-neutral-400 underline-offset-2 transition-all hover:text-neutral-600 dark:decoration-neutral-600 dark:hover:text-neutral-300"
-          >
-            personal website
-          </a>
+          <div className="flex items-baseline gap-2">
+            <span className="font-medium">personal website</span>
+            <a
+              href="https://github.com/emma-zhong/personal-website"
+              className="text-neutral-600 underline decoration-neutral-400 underline-offset-2 transition-all hover:text-neutral-900 dark:text-neutral-400 dark:decoration-neutral-600 dark:hover:text-neutral-100"
+            >
+              github
+            </a>
+          </div>
           <p className="mt-1 text-neutral-600 dark:text-neutral-400">
             this site, built with next.js and tailwind css to share my work, courses, and interests
           </p>
