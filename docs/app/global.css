@@ -149,6 +149,33 @@ table {
   text-wrap: balance;
 }
 
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 15rem;
+  align-items: start;
+  gap: 3rem;
+  width: min(52rem, calc(100vw - 2rem));
+}
+
+.home-portrait {
+  width: 100%;
+  height: auto;
+  border-radius: 1.5rem;
+}
+
+@media (max-width: 767px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    width: 100%;
+  }
+
+  .home-portrait {
+    order: -1;
+    width: min(100%, 18rem);
+  }
+}
+
 .signature-name {
   display: block;
   width: min(100%, 32.5rem);
