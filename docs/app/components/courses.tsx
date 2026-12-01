@@ -19,6 +19,7 @@ const COURSE_TERMS: Term[] = [
     term: "summer 2026",
     courses: [
       "cs 160: user interface design and development",
+      "cs 399: cs 61a ta",
     ],
   },
   {
