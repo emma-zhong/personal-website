@@ -151,23 +151,15 @@ table {
 
 .home-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 15rem;
+  grid-template-columns: minmax(0, 1fr) 12rem;
   align-items: start;
-  gap: 3rem;
-  width: min(52rem, calc(100vw - 2rem));
+  gap: 2rem;
+  width: 100%;
 }
 
 .home-portrait {
   width: 100%;
   height: auto;
-}
-
-@media (min-width: 768px) {
-  .home-hero {
-    position: relative;
-    left: 50%;
-    transform: translateX(-50%);
-  }
 }
 
 @media (max-width: 767px) {
