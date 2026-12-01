@@ -148,3 +148,51 @@ table {
 .title {
   text-wrap: balance;
 }
+
+.signature-name {
+  display: block;
+  width: min(100%, 32.5rem);
+  height: auto;
+  overflow: visible;
+}
+
+.signature-name text {
+  font-size: 96px;
+  font-weight: 500;
+  fill: currentColor;
+  fill-opacity: 0;
+  stroke: currentColor;
+  stroke-width: 1.6px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1200px;
+  stroke-dashoffset: 1200px;
+}
+
+.signature-name.is-drawing text {
+  animation: signature-draw 5s ease forwards;
+}
+
+@keyframes signature-draw {
+  0% {
+    fill-opacity: 0;
+    stroke-dashoffset: 1200px;
+  }
+
+  70% {
+    fill-opacity: 0;
+  }
+
+  100% {
+    fill-opacity: 1;
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signature-name text {
+    animation: none;
+    fill-opacity: 1;
+    stroke-dashoffset: 0;
+  }
+}
