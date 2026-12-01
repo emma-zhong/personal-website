@@ -178,8 +178,7 @@ table {
   }
 
   .home-portrait {
-    order: -1;
-    width: min(100%, 18rem);
+    display: none;
   }
 }
 
