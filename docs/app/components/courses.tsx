@@ -92,7 +92,7 @@ export default function Courses() {
                 <div className="text-sm font-semibold text-neutral-700 dark:text-neutral-200">
                   {term}
                 </div>
-                <ul className="mt-2 list-disc pl-5 text-neutral-800 dark:text-neutral-200 space-y-1">
+                <ul className="mt-2 text-neutral-800 dark:text-neutral-200 space-y-1">
                   {courses.map((course) => (
                     <li key={course} className="leading-snug">
                       {course}
